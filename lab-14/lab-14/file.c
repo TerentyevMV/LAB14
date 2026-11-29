@@ -9,9 +9,9 @@ int task1();
 int task2();
 int task3();
 
-int* full_elements(int* ptr_array, int n); //-заполнение массива значениями(например, из функции зад.2 лаб.8)
-int put_elements(int* ptr_array, int n); //-печать элементов массива
-int* calc_elements(int* ptr_array, int n); //-обработка элементов массива(см.инд.вариант  зад. 1.3 в работе 11)
+int* full_elements(int* ptr_array, int n); 
+int put_elements(int* ptr_array, int n); 
+int* calc_elements(int* ptr_array, int n); 
 
 int sum_elements(int* ptr_array, int begin, int end);
 int find_element(int* ptr_array, int n, int element);
