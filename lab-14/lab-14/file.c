@@ -21,8 +21,8 @@ int find_min_element(int* ptr_array, int start, int end, int size);
 int main() {
 	setlocale(LC_ALL, ".UTF-8");
 
-	//task1();
-	//task2();
+	task1();
+	task2();
 	task3();
 	return 0.;
 }
